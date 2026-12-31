@@ -22,7 +22,7 @@
 
 ---
 ## 現在取り組んでいること
-None
+![Re-Asurajang](https://github.com/hiroQ-Q)
 ---
 
 <blockquote>
