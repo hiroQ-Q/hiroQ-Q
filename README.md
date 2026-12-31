@@ -22,7 +22,8 @@
 
 ---
 ## 現在取り組んでいること
-![Re-Asurajang](https://github.com/hiroQ-Q)
+![Re-Asurajang](https://github.com/hiroQ-Q](https://github.com/hiroQ-Q/Re-Asurajang)
+
 ---
 
 <blockquote>
